@@ -1,0 +1,8 @@
+---
+- name: create a file using ansible
+  hosts: localhost
+  tasks:
+    - name: create a demo file
+      ansible.builtin.file:
+        path: /root/demo.txt
+        state: touch
